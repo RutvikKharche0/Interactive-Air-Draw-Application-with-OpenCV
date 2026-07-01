@@ -1,0 +1,27 @@
+Software Requirements:-
+This project requires the following software and libraries to run properly.
+
+Prerequisites:-
+Python (version 3.9 or higher)
+This project is built using Python, so you will need to have Python installed on your machine.
+
+Flask (version 2.0 or higher)
+A lightweight WSGI web application framework for Python.
+
+Flask-SQLAlchemy (version 2.5 or higher)
+SQLAlchemy is an ORM (Object-Relational Mapper) for Python, used here for managing the database.
+
+Flask-Login (version 0.5 or higher)
+Provides user session management for the project, allowing users to log in, log out, and manage sessions.
+
+Werkzeug (version 2.0 or higher)
+A comprehensive WSGI web application library, used here for securely hashing passwords.
+
+OpenCV (version 4.5 or higher)
+A library used for computer vision tasks, such as accessing the webcam and processing video frames.
+
+MediaPipe (version 0.8 or higher)
+A library used for hand tracking and gesture recognition in the video feed.
+
+NumPy (version 1.21.0 or higher)
+A library used for numerical computing, especially for handling image data as arrays.
